@@ -1,0 +1,6 @@
+CREATE TABLE food_item(
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL ,
+    quantidade INTEGER,
+    validade DATE
+);

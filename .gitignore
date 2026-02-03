@@ -34,3 +34,8 @@ build/
 
 ### SENHA ###
 .env
+
+### Banco H2 ###
+*.mv.db
+*.trace.db
+/data/
